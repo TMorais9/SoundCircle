@@ -122,9 +122,9 @@ before(async () => {
 after(() => servidor?.parar());
 
 // ---------------------------------------------------------------------------------------------
-// Tabela 1: cenários principais
+// Cenários principais
 // ---------------------------------------------------------------------------------------------
-describe('Tabela 1: cenários principais', () => {
+describe('Cenários principais', () => {
   test('«vocalista em Coimbra» -> Ines Pinho, exata', async () => {
     const { status, corpo } = await chat(servidor.url, { texto: 'vocalista em Coimbra' });
     assert.equal(status, 200);
